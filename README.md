@@ -388,7 +388,7 @@ Some information may become outdated as technologies evolve.
 </p>
 
 <p align="center">
-  Made with curiosity, coffee and probably too many Azure resources. ☕
+  Made with curiosity, Tea and probably too many Azure resources. 🫖
 </p>
 
 <p align="center">
