@@ -1,11 +1,11 @@
 
-<p align="center">
+<h1 align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0078D4&height=180&section=header&text=mscloud-journal&fontSize=45&fontColor=FFFFFF&fontAlignY=38" alt="mscloud-journal" width="100%"/>
-</p>
+</h1>
 
-<h3 align="center">
-  Learning the Microsoft Cloud, one project at a time.
-</h3>
+<p align="center">
+  <strong>Learning the Microsoft Cloud, one project at a time.</strong>
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Microsoft_Cloud-0078D4?style=for-the-badge" alt="Microsoft Cloud"/>
@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="#about">About</a> •
+  <a href="#repository-structure">Folders</a> •
   <a href="#technology-stack">Technologies</a> •
   <a href="#learning-roadmap">Roadmap</a> •
   <a href="#projects-and-labs">Projects</a> •
@@ -25,17 +25,25 @@
 
 ## About
 
-This repository is about the Microsoft Cloud and my journey towards becoming a better Cloud Engineer.
+This is my public learning journal as I work toward becoming a better cloud engineer. I use it to track what I learn, document what I build, and share what I find when things break.
 
-I enjoy exploring new technologies, building cool stuff, figuring out how things work and sometimes breaking things just to understand how to fix them again.
+## Repository Structure
 
-I started this repository to keep track of what I learn, document my projects and share my experiences with others who are interested in the Microsoft Cloud.
+| Folder | Topics |
+| --- | --- |
+| [01 · Azure](01-azure/) | Compute, networking, storage, infrastructure as code, and operations |
+| [02 · Cloud and Datacenter Management](02-cloud-and-datacenter-management/) | Windows Server, Hyper-V, on-premises infrastructure, and hybrid management |
+| [03 · Security](03-security/) | Cloud security, identity, Intune, Purview, Sentinel, and Defender XDR |
+| [04 · Developer Technologies](04-developer-technologies/) | DevOps and Python |
+| [05 · Microsoft 365](05-microsoft-365/) | Microsoft 365, Exchange, and Microsoft Graph |
+| [06 · Windows and Devices](06-windows-and-devices/) | Azure Virtual Desktop and Windows 365 |
+| [07 · Data Platform](07-data-platform/) | Azure Arc for SQL, Cosmos DB, Azure Database for MySQL, and data governance |
+| [08 · Reference Architectures](08-reference-architectures/) | Designs and diagrams spanning multiple technology areas |
+| [90 · Shared](90-shared/) | Files reused across technology areas |
+| [91 · Resources](91-resources/) | Supporting learning materials |
+| [99 · Assets](99-assets/) | Images and other media |
 
-Not everything here will be perfect. Some things will work, others won't, and I'll probably revisit quite a few of them as I learn more.
-
-That's part of the fun.
-
-> Building stuff is education, not a waste of money. 😊
+The folders are placeholders for future notes, labs, scripts, diagrams, and troubleshooting guides. The [learning roadmap](#learning-roadmap) lists the topics I plan to cover.
 
 ## Technology Stack
 
@@ -60,42 +68,11 @@ These are some of the technologies I'm exploring throughout this journey.
   <img src="https://img.shields.io/badge/Bicep-0078D4?style=flat-square" alt="Bicep"/>
 </p>
 
-## What You'll Find Here
-
-| | Content | Description |
-|---|---|---|
-| 📚 | **Documentation** | Personal notes, technical explanations and guides |
-| 🧪 | **Labs** | Hands-on exercises and experiments |
-| 🏗️ | **Architecture** | Infrastructure designs and reference architectures |
-| ⚙️ | **Automation** | PowerShell, Python, Bicep and Terraform |
-| 🔧 | **Troubleshooting** | Problems, solutions and lessons learned |
-| 🔐 | **Security** | Identity, hardening and security configurations |
-| 🚀 | **Projects** | Putting everything together and building cool stuff |
-
----
-
-## Currently Working On
-
-I'll use this section to keep track of my active projects, experiments and learning goals.
-
-| Project / Topic | Technology | Status |
-|---|---|---|
-| Repository setup | GitHub | 🟡 In progress |
-
 ## Learning Roadmap
 
-There is a lot to explore within the Microsoft Cloud ecosystem.
-
-This roadmap helps me keep track of what I want to learn, what I'm currently working on and what I've already accomplished.
-
-The categories are inspired by the Microsoft MVP Technology Areas and reflect my personal technical interests.
+The seven categories are inspired by the Microsoft MVP Technology Areas. Expand a category to see the topics I plan to study.
 
 ### Progress Overview
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Technology_Areas-41-0078D4?style=for-the-badge" alt="41 Technology Areas"/>
-  <img src="https://img.shields.io/badge/Categories-7-0078D4?style=for-the-badge" alt="7 Categories"/>
-</p>
 
 | Technology Category | Technology Areas | Completed | In Progress |
 |---|:---:|:---:|:---:|
@@ -252,21 +229,11 @@ That's usually when I learn the most.
 
 ## Projects and Labs
 
-This section will grow as I build more things.
-
-### Active Projects
-
-| Project | Technologies | Status |
-|---|---|---|
-| mscloud-journal | GitHub, Markdown | 🟡 In progress |
-
-### Completed Projects
-
-Completed projects will be listed here alongside their documentation, source code and lessons learned.
+I'm currently setting up the journal. As I complete projects and labs, I'll link to their documentation, source code, and lessons learned here.
 
 ### Project Ideas
 
-Some things I'd like to explore in the future:
+These are planned projects and labs.
 
 - [ ] Azure Landing Zone
 - [ ] Hybrid Cloud Infrastructure
@@ -288,32 +255,6 @@ Some things I'd like to explore in the future:
 - [ ] Microsoft Purview and Data Governance
 
 ---
-
-## Repository Structure
-
-This is the planned structure of the repository. It will evolve as I add more content.
-
-```text
-mscloud-journal/
-│
-├── azure/
-├── cloud-and-datacenter-management/
-├── security/
-├── developer-technologies/
-├── microsoft-365/
-├── windows-and-devices/
-├── data-platform/
-│
-├── reference-architectures/
-├── shared/
-├── resources/
-├── assets/
-│
-├── README.md
-└── LICENSE
-```
-
-Each technology area may include documentation, labs, scripts, architecture diagrams, configurations and troubleshooting notes.
 
 ## Resources
 
@@ -348,11 +289,7 @@ Some of the resources I'll be using throughout this journey.
 
 ## A Note on Costs
 
-Building things in the cloud can cost money.
-
-Personally, I see experimenting with technology as an investment in my education.
-
-Where possible, I'll document:
+When a lab uses paid cloud resources, I'll document the following where possible.
 
 - Estimated deployment costs
 - Running costs
